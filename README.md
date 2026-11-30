@@ -155,7 +155,7 @@ sent to the Canvas address it's paired with.
 
 All settings are in `.env.example`. The important ones:
 
-- `RETENTION_DAYS` (default 365 on Render): chats and flags older than
+- `RETENTION_DAYS` (default 14 on Render): chats and flags older than
   this are deleted automatically. Set it to match your district agreements.
 - `RESUME_HOURS` (12): a student returning within this window continues
   their last chat. **+ New chat** starts fresh.
