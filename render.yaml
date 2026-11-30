@@ -35,7 +35,7 @@ services:
       - key: RATE_LIMIT_PER_15_MIN
         value: "60"
       - key: RETENTION_DAYS
-        value: "365"
+        value: "14"
 
 databases:
   - name: student-tutor-db
